@@ -1,0 +1,9 @@
+# Common caches
+node_modules/
+.turbo/
+.vite/
+.parcel-cache/
+
+# Tooling caches
+.eslintcache
+*.tsbuildinfo
